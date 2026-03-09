@@ -35,6 +35,14 @@ ERAYA → Human Health Intelligence
 
 Bhumisetu → Land & Environmental Intelligence
 
+                 ERAYA Intelligence System
+                         │
+     ┌───────────────────┼───────────────────┐
+     │                   │                   │
+  ERAYA               Bhumisetu           BhumiRaksha
+Human Health      Land & Environmental     Planetary
+Intelligence         Intelligence          Protection
+
 BhumiRaksha → Planetary Protection Intelligence
 
 ---
