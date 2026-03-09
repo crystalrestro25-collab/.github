@@ -19,6 +19,15 @@ Planetary Protection Platform addressing waste intelligence, circular resource s
 To build an integrated intelligence framework connecting human health, environmental sustainability and planetary protection.
 
 ---
+## Ecosystem Architecture
+
+ERAYA Intelligence System
+
+ERAYA → Human Health Intelligence
+
+Bhumisetu → Land & Environmental Intelligence
+
+BhumiRaksha → Planetary Protection Intelligence
 
 ### Core Domains
 
